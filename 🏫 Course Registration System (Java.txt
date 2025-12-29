@@ -1,0 +1,114 @@
+🏫 Course Registration System (Java)
+👋 Overview
+This project is a Java console-based course registration system, demonstrating how to use custom linked lists, object-oriented design, and basic user interaction via the command line.
+
+It allows managing:
+
+Students
+Courses
+Student course registrations
+All using your own data structures — no built-in collections like ArrayList.
+⚙️ Features
+👨‍🎓 Student Management (StudentsList)
+Add students to the front or end of the list
+Remove from front or end
+Display all students in a formatted table
+Sort students by academic level and last name
+Search for a student by ID
+Remove duplicate students
+Clear the entire student list
+📚 Course Management (CourseList)
+Add new course to front or end
+Remove first or last course
+Print all courses
+Search for a course by ID
+Get total number of courses
+Clear all courses
+📝 Course Registration (Course_Registration)
+Register students to a course (front or end)
+Remove registration (front or end)
+Retrieve a student's letter grade by course ID
+View all registered courses
+Remove duplicate registrations
+Clear all registrations
+🧾 Class Entities
+The following classes define key data models:
+
+Course — course details (ID, initials, professor, schedule, credit hours)
+Student_Course — relationships between Student and Course with grades
+Students (not shown in your code snippet but assumed) — basic student info
+🧠 Data Structures
+Each major entity (Students, Courses, Registrations) is stored using a Singly Linked List, implemented manually using a nested Node class.
+This provides learning experience in low-level data management.
+🚀 How to Run
+Requirements:
+
+Java 8 or later (JDK 1.8+)
+Any terminal or Java IDE (e.g. IntelliJ, Eclipse, VS Code)
+Run from Command Line:
+javac Demo.java
+java Demo
+
+javac Demo.java
+java Demo
+Navigation is straightforward — all input happens in the console.
+
+📦 CourseRegistrationSystem
+ ┣ 📜 Demo.java                  # Main entry point / menus
+ ┣ 📜 Course.java                # Course class definition
+ ┣ 📜 Students.java              # Student class definition
+ ┣ 📜 Student_Course.java        # Relationship between Student and Course
+ ┣ 📜 CourseList.java            # Linked list for courses
+ ┣ 📜 StudentsList.java          # Linked list for students
+ ┣ 📜 Course_Registration.java   # Linked list for course registrations
+ ┗ 📜 README.md                  # Project documentation
+
+
+🧩 Key Concepts Demonstrated
+Concept	Description
+Object-Oriented Programming	Encapsulation, constructors, getters
+Data Structures	Custom singly linked lists
+Algorithms	Sorting and duplicate removal
+File Organization	Multiple classes and cohesive design
+Console I/O	Scanner usage for interactive menus
+Exception Handling	NoSuchElementException for empty lists
+📸 Example Output
+
+Main Menu:
+1. Students Menu
+2. Courses Menu
+3. Register for a class
+4. Exit
+Enter choice: 1
+
+Students Menu:
+1. Add student
+2. Remove front
+3. Remove end
+4. Display all
+5. Sort list
+6. Search student by ID
+7. Clear all
+8. Return to main
+Enter option: 4
+
+ID        FirstName  LastName  Major             Level      FirstYear  CurrYear  GradYear
+------------------------------------------------------------------------------------
+101       John       Smith    Computer Science   Junior     2023       2025      2026
+
+
+🧑‍💻 Future Improvements
+ Add file persistence (save/load students and courses to .csv or .json)
+ Implement a GUI (JavaFX or Swing)
+ Add data validation and error handling for invalid inputs
+ Convert linked lists to use generics
+ Add GPA computation logic
+
+📜 License
+This project is open-source and free to use for educational purposes.
+You can modify and redistribute it freely, provided you give credit to the original author.
+
+💡 Author
+  John Delfin
+📍 [Dominican University]
+💬 “Learning data structures one node at a time.”
